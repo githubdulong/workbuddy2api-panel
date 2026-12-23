@@ -9,7 +9,7 @@
   },
   "panel": {
     "package_detail_limit": 5,
-    "update_check": true,
+    "update_check": false,
     "update_channel": "stable"
   },
   "logging": {
@@ -68,7 +68,7 @@
     "user_agent": "",
     "client_version": "",
     "cli_version": "",
-    "client_name": "",
+    "client_name": "WorkBuddy",
     "device_token": "",
     "device_token_file": "",
     "passthrough_ip": false,

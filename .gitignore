@@ -54,3 +54,5 @@ SPEC.md
 *.zip
 server.exe
 .DS_Store
+
+logs/
